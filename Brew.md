@@ -1,5 +1,3 @@
-# Brew
-
 **Brew** is a package manager for MacOS and Linux.
 
 ## Why it is installed
